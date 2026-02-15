@@ -1,0 +1,151 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Next.js build output
+.next/
+out/
+build/
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+.nyc_output
+
+# TypeScript
+*.tsbuildinfo
+.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Temporary folders
+tmp/
+temp/
+.tmp/
+
+# Vercel deployment files
+.vercel
+
+# Netlify deployment files
+.netlify/
+
+# Local development files
+.cache/
+.parcel-cache/
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Archive files (like the zip file in your project)
+*.zip
+*.rar
+*.tar
+*.tar.gz
+*.tar.bz2
+*.7z
+
+# Package lock files (choose one based on your package manager)
+# Uncomment the one you DON'T want to track
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# System and backup files
+*.bak
+*.backup
+*.old
+*.orig
+*.tmp
+
+# Secret and config files
+config.local.js
+config.local.ts
+secrets.json
+.secrets
+
+# Test coverage and reports
+coverage.lcov
+test-results/
+playwright-report/
+test-output/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Certificate files
+*.pem
+*.key
+*.crt
+*.cert
+
+# Docker files (if using Docker)
+docker-compose.override.yml
+
+# Turborepo cache
+.turbo/
+
+# Sentry
+.sentryclirc
+
+# clerk configuration (can include secrets)
+/.clerk/
+.env*.local

@@ -1,0 +1,5 @@
+<svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="12" width="16" height="16" rx="8" fill="none" stroke="#cccccc" stroke-width="2"/>
+  <circle cx="12" cy="20" r="4" fill="#cccccc"/>
+  <text x="25" y="25" font-family="Arial, sans-serif" font-size="14" font-weight="500" fill="#cccccc">Logoipsum</text>
+</svg>
