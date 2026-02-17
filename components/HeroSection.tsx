@@ -45,7 +45,7 @@ const HeroSection: React.FC = () => {
         {/* Action Button */}
         <div className="flex flex-row items-center justify-center mb-2 sm:mb-4">
           <AnimatedButton
-            href="https://t.me/+mgWm8GzSMp83MDhl"
+            href="https://t.me/+NDcyEQGwbcozNDk1"
             className="group px-3 py-1.5 sm:px-6 sm:py-3 text-[10px] sm:text-sm"
             rightIcon={
               <ArrowUpRight
